@@ -4,13 +4,6 @@
 
 A content-based movie recommendation application built using **Python, Scikit-learn, Streamlit, and TMDB API**. It uses TF-IDF vectorization and cosine similarity to recommend movies based on content similarity, with dynamically fetched movie posters and metadata.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![TMDB](https://img.shields.io/badge/TMDB-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white)
-
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Application-success?style=for-the-badge)](YOUR_STREAMLIT_APP_URL)
-
 ---
 
 ## 📌 Overview
@@ -167,7 +160,7 @@ TMDB_API_KEY = "your_tmdb_api_key"
 
 ## 📸 Application Preview
 
-![Movie Recommendation System](screenshots/movie-recommender.png)
+![Movie Recommendation System](screenshots/movie.recommend.png)
 
 *Interactive movie selection, recommendations, and poster display.*
 
